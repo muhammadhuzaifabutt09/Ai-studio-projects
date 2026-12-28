@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">A52s ProCam</string>
+    <string name="widget_name">A52s ProCam Quick Launch</string>
+    <string name="widget_desc">One-tap launch for Pro Camera, HDR10+ burst, 4K60 video, and offline ISP Lab.</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_isp">ISP Lab</string>
+    <string name="tab_video">Video</string>
+    <string name="tab_hardware">Core</string>
+</resources>

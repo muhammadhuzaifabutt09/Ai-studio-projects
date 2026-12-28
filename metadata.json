@@ -1,0 +1,6 @@
+{
+  "name": "A52s ProCam",
+  "description": "Hardware-level Camera2 API Level 3 pro camera and offline computational photo/video studio tuned for Samsung Galaxy A52s with One UI dark mode, HDR10+ 4K60, RAW DNG, and home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
